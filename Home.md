@@ -13,10 +13,10 @@ A common geodata workflow includes the steps to `find and combine` multiple feat
 <HTML>
 
 <body>
-<table border:"0px" cellpadding="10">
+<table border:"0px" cellpadding="10" width="800">
 <tr>
 
-<td border="0px">
+<td border="0px" width="50%">
 Governments at the national, state, county, and local levels produce open data is published for different feature types.  <p>
 The three geospatial data types we'll focus on are: <p>
 <ul>
@@ -25,8 +25,8 @@ The three geospatial data types we'll focus on are: <p>
   <li>Polygon</li>
 </ul>
 </td>
-<td border="0px">
-<img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="600" height="500" align="center"/>
+<td border="0px" width="50%">
+<img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="50%" height="500" align="center"/>
 </td>
 </tr>
 
