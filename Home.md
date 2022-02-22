@@ -6,9 +6,7 @@ Geospatial data is important in many civic tech projects.  The data, published b
   * [accessthedata](https://github.com/hackforla/access-the-data) - Combines 311 requests (**point** features) and Neighborhood Council boundaries (**polygon** features) to create data stories for workshops
   * [Pedestrian Safety Analysis](https://github.com/hackforla/data-science/tree/main/Pedestrian_Data) - Maps traffic accidents (**point** features), administrative boundaries (**polygon** features), and intersection data (**point** features) to analyze accident patterns
 
-A common geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled, statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features. <br> <br>
-
-
+The typical geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled, statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features. <br><br>
 
 <HTML>
 
@@ -17,7 +15,7 @@ A common geodata workflow includes the steps to `find and combine` multiple feat
 <tr>
 
 <td border="0px" width="600">
-Governments at the national, state, county, and local levels produce open data.  Each is purpose built, by a department for a given use. Geospatial analysts need to understand this, and the implications to fuse with other sources.  <p>
+Governments at the national, state, county, and local levels produce open data.  Each is purpose-built, by a department for a given use. Geospatial analysts need to understand the why of the data and its implications for data fusion.  <p>
 
 In Los Angeles, there are some important sites for data.
 
