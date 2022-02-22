@@ -36,10 +36,9 @@ For example: <p>
 
 This note is intended to get you started with basic geospatial analysis in the python ecosystem.  Specifically:
 
-  1) Identify common sources and formats of geospatial data
-  2) Use geopandas, and supporting libraries, for processing
-  3) Basic map visualizations in geospatial analysis
-  4) Putting it all together
+  1) Use geopandas, and supporting libraries, for processing
+  2) Basic map visualizations in geospatial analysis
+  3) Putting it all together
 
 
 
