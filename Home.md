@@ -10,10 +10,10 @@ A common theme in geospatial analysis is to `combine` multiple layers into an a 
 
 <HTML>
 <body>
-<table border="0px" cellpadding="5">
+<table border="0px" cellpadding="10">
 <tr>
 
-<td>
+<td border="0px">
 For example: <p>
 <ul>
   <li>Point</li>
@@ -21,7 +21,7 @@ For example: <p>
   <li>Polygon</li>
 </ul>
 </td>
-<td>
+<td border="0px">
 <img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="500" height="400" align="center"/>
 </td>
 </tr>
@@ -29,3 +29,28 @@ For example: <p>
 </table>
 </body>
 </html>
+
+This note is intended to get you started with basic geospatial analysis in the python ecosystem.  Specifically:
+
+  1) Identify common sources and formats of geospatial data
+  2) Use geopandas, and supporting libraries, for processing
+  3) Basic map visualizations in geospatial analysis
+  4) Putting it all together
+
+# Prerequisites
+
+This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).
+
+# Geospatial Analysis
+
+## Data
+
+## geopandas
+
+## Visualization
+
+## Putting it all together
+
+# Resources
+
+# References
