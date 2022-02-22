@@ -6,7 +6,7 @@ Geospatial data is important in many civic tech projects.  The data, published b
   * [accessthedata](https://github.com/hackforla/access-the-data) - Combines 311 requests (**point** features) and Neighborhood Council boundaries (**polygon** features) to create data stories for workshops
   * [Pedestrian Safety Analysis](https://github.com/hackforla/data-science/tree/main/Pedestrian_Data) - Maps traffic accidents (**point** features), administrative boundaries (**polygon** features), and intersection data (**point** features) to analyze accident patterns
 
-A common geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features. <br> <br>
+A common geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled, statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features. <br> <br>
 
 
 
@@ -50,9 +50,7 @@ This note assumes you know the basics of python and jupyter for [data analysis](
 
 # Geospatial Analysis
 
-## Data
-
-## geopandas
+## Python libraries
 
 ## Visualization
 
