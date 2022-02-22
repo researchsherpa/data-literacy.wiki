@@ -34,7 +34,7 @@ The three geospatial data types we'll focus on are: <p>
 </ul>
 </td>
 <td border="0px" width="600">
-<img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="600" height="500" align="center"/>
+<img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="600" height="400" align="center"/>
 </td>
 </tr>
 
