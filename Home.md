@@ -10,7 +10,7 @@ A common theme in geospatial analysis is to `combine` multiple layers into an a 
 
 <HTML>
 <body>
-<table border="0" cellpadding="5">
+<table border="0px" cellpadding="5">
 <tr>
 
 <td>
