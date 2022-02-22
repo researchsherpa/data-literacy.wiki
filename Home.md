@@ -13,11 +13,11 @@ A common geodata workflow includes the steps to `find and combine` multiple feat
 <HTML>
 
 <body>
-<table border:"0px" cellpadding="10" width="800">
+<table border:"0px" cellpadding="10" width="1000">
 <tr>
 
 <td border="0px" width="400">
-Governments at the national, state, county, and local levels produce open data is published for different feature types.  <p>
+Governments at the national, state, county, and local levels produce open data.  Each is purpose built, by a department for a given use. Geospatial analysts need to understand this, and the implications to fuse with other sources.  <p>
 The three geospatial data types we'll focus on are: <p>
 <ul>
   <li>Point</li>
@@ -25,7 +25,7 @@ The three geospatial data types we'll focus on are: <p>
   <li>Polygon</li>
 </ul>
 </td>
-<td border="0px" width="400">
+<td border="0px" width="500">
 <img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="600" height="500" align="center"/>
 </td>
 </tr>
