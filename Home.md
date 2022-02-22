@@ -17,8 +17,8 @@ A common geodata workflow includes the steps to `find and combine` multiple feat
 <tr>
 
 <td border="0px">
-Open data sources are published for different feature types.  <p>
-For example: <p>
+Governments at the national, state, county, and local levels produce open data is published for different feature types.  <p>
+The three geospatial data types we'll focus on are: <p>
 <ul>
   <li>Point</li>
   <li>Line</li>
@@ -26,7 +26,7 @@ For example: <p>
 </ul>
 </td>
 <td border="0px">
-<img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="500" height="400" align="center"/>
+<img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="600" height="500" align="center"/>
 </td>
 </tr>
 
