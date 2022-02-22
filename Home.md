@@ -13,11 +13,19 @@ A common geodata workflow includes the steps to `find and combine` multiple feat
 <HTML>
 
 <body>
-<table border:"0px" cellpadding="10" width="1000">
+<table border:"0px" cellpadding="10" width="1200">
 <tr>
 
-<td border="0px" width="400">
+<td border="0px" width="600">
 Governments at the national, state, county, and local levels produce open data.  Each is purpose built, by a department for a given use. Geospatial analysts need to understand this, and the implications to fuse with other sources.  <p>
+
+In Los Angeles, there are some important sites for data.
+
+<ol>
+  <li> The City of Los Angeles has two data portals, [data.lacity.org](data.lacity.org) and [geohub.lacity.org](geohub.lacity.org).  You need to explore the data at each of these sites.
+  <li> The County of LA also publishes data.
+  <li> The Southern California Association of Governments (SCAG) also publishes open data on the LA region.
+</ol>
 The three geospatial data types we'll focus on are: <p>
 <ul>
   <li>Point</li>
@@ -25,7 +33,7 @@ The three geospatial data types we'll focus on are: <p>
   <li>Polygon</li>
 </ul>
 </td>
-<td border="0px" width="500">
+<td border="0px" width="600">
 <img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="600" height="500" align="center"/>
 </td>
 </tr>
