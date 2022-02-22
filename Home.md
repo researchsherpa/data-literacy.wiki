@@ -8,9 +8,11 @@ Location data is important in many civic tech projects.  Geospatial data is used
 
 A common theme in geospatial analysis is to `combine` multiple layers into an a unified picture of the world.  One variable may be used for the analysis, but understanding comes from the other contextual features.
 
-<div>
-<table>
+<HTML>
+<body>
+<table border="0" cellpadding="5">
 <tr>
+
 <td>
 For example: <p>
 <ul>
@@ -23,5 +25,7 @@ For example: <p>
 <img src="https://cityofdelta.net/sites/default/files/styles/gallery500/public/imageattachments/planning/page/2321/what_is_gis_0.jpg" width="500" height="400" align="center"/>
 </td>
 </tr>
+
 </table>
-</div>
+</body>
+</html>
