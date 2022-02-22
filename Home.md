@@ -22,7 +22,7 @@ Governments at the national, state, county, and local levels produce open data. 
 In Los Angeles, there are some important sites for data.
 
 <ol>
-  <li> The City of Los Angeles has two data portals, [data.lacity.org](data.lacity.org) and [geohub.lacity.org](geohub.lacity.org).  You need to explore the data at each of these sites.
+  <li> The City of Los Angeles has two data portals, <a href="https://data.lacity.org">LA Data</a> and <a href="https://geohub.lacity.org">LA geodata</a>.  Explore the data at each of these sites to see what they offer!
   <li> The County of LA also publishes data.
   <li> The Southern California Association of Governments (SCAG) also publishes open data on the LA region.
 </ol>
