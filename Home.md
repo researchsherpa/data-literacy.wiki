@@ -1,12 +1,12 @@
 # Introduction
 
-Geospatial data is important in many civic tech projects.  It is used in multiple hackforla projects.  A few examples include:
+Geospatial data is important in many civic tech projects.  It is used in multiple hackforla projects.  A few recent examples include:
 
   * [311-data](https://github.com/hackforla/311-data) - Foundation project combining live 311 data (**point** features) and Neighborhood Council (**polygon** features) into a portal for empowerla
   * [accessthedata](https://github.com/hackforla/access-the-data) - Combines 311 requests (**point** features) and Neighborhood Council boundaries (**polygon** features) to create data stories for workshops
   * [Pedestrian Safety Analysis](https://github.com/hackforla/data-science/tree/main/Pedestrian_Data) - Maps traffic accidents (**point** features), administrative boundaries (**polygon** features), and intersection data (**point** features) to analyze accident patterns
 
-A common theme in geospatial analysis is to `combine` multiple layers into an a unified picture of the world.  One variable may be used for the analysis, but understanding comes from the other contextual features.
+A common geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features.
 
 <HTML>
 
