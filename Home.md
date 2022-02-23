@@ -21,8 +21,8 @@ In Los Angeles, there are some important sites for data.
 
 <ol>
   <li> The City of Los Angeles has two data portals, <a href="https://data.lacity.org">LA Data</a> and <a href="https://geohub.lacity.org">LA geodata</a>.  Explore the data at each of these sites to see what they offer!
-  <li> The County of LA also publishes data.
-  <li> The Southern California Association of Governments (SCAG) also publishes open data on the LA region.
+  <li> The County of LA also <a href="https://data.lacounty.gov/">publishes data</a>.  You always need to understand which jurisdiction is responsible for the data.  A good example is the property tax assessor - that is usually a county function.
+  <li> The Southern California Association of Governments (SCAG) also publishes <a href="https://gisdata-scag.opendata.arcgis.com/">open data</a> on the LA region.
 </ol>
 The three geospatial data types we'll focus on are: <p>
 <ul>
