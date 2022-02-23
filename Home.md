@@ -62,7 +62,7 @@ It is often said that [spatial is special](https://www.e-education.psu.edu/maps/
 
 # Geospatial Tools, Analysis, and Visualization
 
-This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).  It is focused on basic geodata tools.  There are many options not covered.  For example, it does not address GIS tools, like QGIS or ArcGIS.  I've also limited the explanation of map visualization tools.  There are many options.
+This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).  It is focused on basic geodata tools.  There are many options not covered.  For example, it does not address GIS tools, like QGIS or ArcGIS.  I've also limited the explanation of map visualization tools.  There are [many options](https://holoviz.org/tutorial/Overview.html).
 
 ## Python libraries
 
