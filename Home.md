@@ -51,7 +51,7 @@ Geospatial data formats include both vector and raster.  For this brief I focus 
 </body>
 </html>
 
-It is often said that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html).  Geodata enables `where` in our models, but it requires we deal with some representational issues.  It adds to non-spatial data science, providing notions of location, distance, and spatial interactions/relationships.  I'll address a few issues to wrap up this section.
+It is often said that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html).  Geodata enables the `where` in our models, but it requires that we deal with some representational issues.  It adds to non-spatial data science, providing notions of location, distance, and spatial interactions/relationships.  I'll address a few issues to wrap up this section.
 
   1. Coordinate reference systems - 
 
