@@ -8,6 +8,7 @@ Geospatial data is important in many civic tech projects.  The data, published b
 
 The typical geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled, statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features. <br><br>
 
+# Understand the Data
 <HTML>
 
 <body>
@@ -23,7 +24,7 @@ In Los Angeles, there are some important sites for data.
   <li> The City of Los Angeles has two data portals, <a href="https://data.lacity.org">LA Data</a> and <a href="https://geohub.lacity.org">LA geodata</a>.  Explore the data at each of these sites to see what they offer!
   <li> The County of LA also <a href="https://data.lacounty.gov/">publishes data</a>.  You always need to understand which jurisdiction is responsible for the data.  A good example is the property tax assessor - that is usually a county function.
   <li> The Southern California Association of Governments (SCAG) also publishes <a href="https://gisdata-scag.opendata.arcgis.com/">open data</a> on the LA region.
-  <li> Finally, while there are many other data sources a couple could be important.  First is <a href="https://www.census.gov/data.html">US Census data</a>.  It is the authoritative source for demographics, but it can be a bit complicated to navigate.  Second is <a href="https://www.openstreetmap.org/#map=5/38.007/-95.844">OpenStreetMap</a>.  OSM has good road network data, points of interest, and an open source geocoder!
+  <li> Finally, while there are many other data sources, a couple are important.  First is <a href="https://www.census.gov/data.html">US Census data</a>.  It is the authoritative source for demographics, but it can be a bit complicated to navigate.  Second is <a href="https://www.openstreetmap.org/#map=5/38.007/-95.844">OpenStreetMap</a>.  OSM has good road network data, points of interest, and an open source geocoder!
 </ol>
 The three geospatial data types we'll focus on are: <p>
 <ul>
