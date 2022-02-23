@@ -7,11 +7,12 @@ Geospatial data is important in many civic tech projects.  The data, published b
   * [Pedestrian Safety Analysis](https://github.com/hackforla/data-science/tree/main/Pedestrian_Data) - Maps traffic accidents (**point** features), administrative boundaries (**polygon** features), and intersection data (**point** features) to analyze accident patterns
 
 The typical geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled, statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features. <br><br>
-This note is intended to get you started with basic geospatial analysis in the python ecosystem.  Specifically:
+This note is intended to get you started with basic geospatial analysis.  Specifically:
 
-  1) Use geopandas, and supporting libraries, for processing
-  2) Basic map visualizations in geospatial analysis
-  3) Putting it all together
+  1) Geodata overview and where to look for the data
+  2) Using the python data ecosystem to process and analyze
+  3) Basic map visualizations in geospatial analysis
+  4) Ideas on putting it all together
 
 
 # Understanding Geospatial Data
@@ -51,7 +52,7 @@ Geospatial data formats include both vector and raster.  For this brief I focus 
 </body>
 </html>
 
-It is often said that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html).  Geodata enables the `where` in our models, but it requires that we deal with some representational issues.  It adds to non-spatial data science, providing notions of location, distance, and spatial interactions/relationships.  I'll address a few issues to wrap up this section.
+It is often said that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html).  Geodata enables the `where` in our models. It adds to non-spatial data science, providing notions of location, distance, and spatial interactions/relationships.  To use spatial data we need to deal with some representational issues. I'll address a few issues to wrap up this section.
 
   1. Coordinate reference systems - 
 
@@ -61,7 +62,7 @@ It is often said that [spatial is special](https://www.e-education.psu.edu/maps/
 
 # Geospatial Tools, Analysis, and Visualization
 
-This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).
+This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).  It is focused on the basic tools to use geodata.  It does not address GIS tools, like QGIS or ArcGIS.  
 
 ## Python libraries
 
