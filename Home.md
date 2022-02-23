@@ -59,7 +59,7 @@ It is often said that [spatial is special](https://www.e-education.psu.edu/maps/
 
   3. Standards
 
-# Geospatial Analysis
+# Geospatial Tools, Analysis, and Visualization
 
 This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).
 
