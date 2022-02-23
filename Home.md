@@ -9,7 +9,7 @@ Geospatial data is important in many civic tech projects.  The data, published b
 The typical geodata workflow includes the steps to `find and combine` multiple feature layers into a unified picture of the world.  Once the data is assembled, statistical and visualization tools are used to tell the story.  Analysis may be centered on one variable, but understanding comes from the other contextual features. <br><br>
 This note is intended to get you started with basic geospatial analysis.  Specifically:
 
-  1) Geodata overview and where to look for the data
+  1) Geodata overview and where to look for data
   2) Using the python data ecosystem to process and analyze
   3) Basic map visualizations in geospatial analysis
   4) Ideas on putting it all together
@@ -62,7 +62,7 @@ It is often said that [spatial is special](https://www.e-education.psu.edu/maps/
 
 # Geospatial Tools, Analysis, and Visualization
 
-This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).  It is focused on the basic tools to use geodata.  It does not address GIS tools, like QGIS or ArcGIS.  
+This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).  It is focused on basic geodata tools.  There are many options not covered.  For example, it does not address GIS tools, like QGIS or ArcGIS.  I've also limited the explanation of map visualization tools.  There are many options.
 
 ## Python libraries
 
