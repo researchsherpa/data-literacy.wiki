@@ -51,7 +51,9 @@ Geospatial data formats include both vector and raster.  For this brief I focus 
 </body>
 </html>
 
-It's worth realizing that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html)
+Finally, as we develop the discipline of spatial data science, we need to understand that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html).  It enables the notion of `where` in our models, but it requires we deal with some representational issues.  I'll address a few to wrap up this section.
+
+  1. 
 
 
 
