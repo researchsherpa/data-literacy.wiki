@@ -15,7 +15,7 @@ The typical geodata workflow includes the steps to `find and combine` multiple f
 <tr>
 
 <td border="0px" width="600">
-Governments at the national, state, county, and local levels produce open data.  Each is purpose-built, by a department for a given use. Geospatial analysts need to understand the why of the data and its implications for data fusion.  <p>
+Governments at the national, state, county, and local levels produce open data.  Each dataset is purpose-built, by a department for a given use. Geospatial analysts need to understand the why of the data and its implications for data fusion.  <p>
 
 In Los Angeles, there are some important sites for data.
 
@@ -23,12 +23,13 @@ In Los Angeles, there are some important sites for data.
   <li> The City of Los Angeles has two data portals, <a href="https://data.lacity.org">LA Data</a> and <a href="https://geohub.lacity.org">LA geodata</a>.  Explore the data at each of these sites to see what they offer!
   <li> The County of LA also <a href="https://data.lacounty.gov/">publishes data</a>.  You always need to understand which jurisdiction is responsible for the data.  A good example is the property tax assessor - that is usually a county function.
   <li> The Southern California Association of Governments (SCAG) also publishes <a href="https://gisdata-scag.opendata.arcgis.com/">open data</a> on the LA region.
+  <li> Finally, while there are many other data sources a couple could be important.  First is <a href="https://www.census.gov/data.html">US Census data</a>.  It is the authoritative source for demographics, but it can be a bit complicated to navigate.  Second is <a href="https://www.openstreetmap.org/#map=5/38.007/-95.844">OpenStreetMap</a>.  OSM has good road network data, points of interest, and an open source geocoder!
 </ol>
 The three geospatial data types we'll focus on are: <p>
 <ul>
-  <li>Point</li>
-  <li>Line</li>
-  <li>Polygon</li>
+  <li>Points</li>
+  <li>Lines</li>
+  <li>Polygons</li>
 </ul>
 </td>
 <td border="0px" width="600">
@@ -60,6 +61,8 @@ This note assumes you know the basics of python and jupyter for [data analysis](
 ## Visualization
 
 ## Putting it all together
+
+### Next steps - GDS
 
 # Resources
 
