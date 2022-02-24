@@ -68,9 +68,24 @@ This note assumes you know the basics of python and jupyter for [data analysis](
 
   - [geopandas](https://geopandas.org/en/stable/docs.html) - Dataframes are a common way to organize information for analysis.  Examples come from pandas, R, and excel.  Geopandas is a (pandas) dataframe with geometry.  It adds spatial support to the basic tools of pandas.  It is the important data structure for python-based geodata.  A few examples include:
 
-  1 - It adds where to the dataframe row.  It can be absolute location, i.e. the lat/long, or, with some computation relative location.
-  2 - Geometries support spatial distance among rows.
-  3 - Geometry adds the ability to combine data.  You can compute intersections or apply features, with geometry, for spatial joins.
+     - It adds where to the dataframe row.  It can be absolute location, i.e. the lat/long, or, with some computation relative location.
+     - Geometries support spatial distance among rows.
+     - Geometry adds the ability to combine data.  You can compute intersections or apply features, with geometry, for spatial joins.
+
+  - [shapely](https://shapely.readthedocs.io/en/stable/manual.html) - The spatial tools in the geodataframe are supplied by the shapely package.  Indeed, the geopandas documentation states that it combines pandas and shapely.  It is not important to understand all the details of the package, but know there are many.  Some examples:
+
+     - area, bounds, length of features with extend (lines, polygons)
+     - contains, covers, crosses can be used with LineStrings (think roads) and polygons (think city)
+     - disjoint, intersects, touches, within predicates are useful with LineStrings and polygons
+     - difference, intersection, union are useful set-oriented operators for polygons
+     - buffer is useful to get an area around a LineString
+     - provides support for geopandas implementation of dissolve() to combine geometries
+
+  - [osmnx](https://github.com/gboeing/osmnx) - Amazing package
+
+  - [pysal](https://pysal.org/) - 
+
+  - [geosnap](https://spatialucr.github.io/geosnap/) - Built with pysal and batteries included (census data)
 
 ## Visualization
 
