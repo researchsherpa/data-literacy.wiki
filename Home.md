@@ -96,6 +96,8 @@ The next couple of packages are specific to geospatial analysis.  They are more 
 
 ## Visualization
 
+As was noted in the [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) there are many different options.  
+
 ## Putting it all together
 
 ### Next steps - GDS
