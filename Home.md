@@ -86,13 +86,13 @@ This note assumes you know the basics of python and jupyter for [data analysis](
 
 The next couple of packages are specific to geospatial analysis.  They are more complex, with a variety of use cases.  I'm including them in this basic interview to give a starting point for the next level of analysis.
 
-  - [pysal](https://pysal.org/) - The swiss army knife for spatial data science.  It was started at Arizona State University, and has a strong core of developers and past participants.  The packages are organized around three themes:
+  - [pysal](https://pysal.org/) - The swiss army knife for spatial data science.  It was started at Arizona State University by Serge Rey and Luc Anselin. It has a strong core of current developers and past participants.  The packages are organized around three themes:
 
-      - Explore - Tools for exploratory spatial data analysis (ESDA).   Two important ones used for analyzing LA data are [momepy](http://docs.momepy.org/en/stable/) (urban morphology) and [spaghetti](https://pysal.org/spaghetti/) (network data analysis).
-      - Model - Statistical and spatial relationship model tools.  For starters, check out [tobler](https://github.com/pysal/tobler).  It provides tools and techniques to combine data from different polygon resolutions.  The techniques can be used to support small-scale analysis, i.e. combining census tract information with Neighborhood Councils for better, current demographics.
-      - Visualize
+      - **Explore** - Tools for exploratory spatial data analysis (ESDA).   Two important ones used for analyzing LA data are [momepy](http://docs.momepy.org/en/stable/) (urban morphology) and [spaghetti](https://pysal.org/spaghetti/) (network data analysis).
+      - **Model** - Statistical and spatial relationship model tools.  For starters, check out [tobler](https://github.com/pysal/tobler).  It provides tools and techniques to combine data from different polygon resolutions.  The techniques can be used to support small-scale analysis, i.e. combining census tract information with Neighborhood Councils for better, current demographics.
+      - **Visualize** - This package includes tools to help design maps (choropleths) and legends.  This is a bit on the geeky side since the tools help to see what your color selections will look like when designing map visualizations. 
 
-  - [geosnap](https://spatialucr.github.io/geosnap/) - Built with pysal and batteries included (census data)
+  - [geosnap](https://spatialucr.github.io/geosnap/) - This project is under development at UC Riverside.  It is led by Serge Rey, one of the core developers of pysal.  It is built with pysal and comes with batteries included (census data).  It is focused on understanding neighborhoods.  This provides some powerful tools for LA (county, city, ...), OC, ...
 
 ## Visualization
 
