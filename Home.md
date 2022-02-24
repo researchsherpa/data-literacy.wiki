@@ -71,6 +71,7 @@ This note assumes you know the basics of python and jupyter for [data analysis](
      - It adds where to the dataframe row.  It can be absolute location, i.e. the lat/long, or, with some computation relative location.
      - Geometries support spatial distance among rows.
      - Geometry adds the ability to combine data.  You can compute intersections or apply features, with geometry, for spatial joins.
+     - geopandas supports multiple file types.  It handles shape and geodatabase files, geoJSON, and parquet.  
 
   - [shapely](https://shapely.readthedocs.io/en/stable/manual.html) - The spatial tools in the geodataframe are supplied by the shapely package.  Indeed, the geopandas documentation states that it combines pandas and shapely.  It is not important to understand all the details of the package, but know there are many.  Some examples:
 
@@ -81,9 +82,15 @@ This note assumes you know the basics of python and jupyter for [data analysis](
      - buffer is useful to get an area around a LineString
      - provides support for geopandas implementation of dissolve() to combine geometries
 
-  - [osmnx](https://github.com/gboeing/osmnx) - Amazing package
+  - [osmnx](https://github.com/gboeing/osmnx) - This is an amazing package.  It combines the data from [osm](https://www.openstreetmap.org/#map=5/37.996/-95.845) with the power of [networkx](https://networkx.org/).  It provides the interface to read osm node-edge graphs by name, mbr, or general geometry.  It has utilities to convert the graph to geodataframes to use with your geopandas tools.  It has a powerful API.  It can generate paths, register external points to the closest edge, and compute complexity measures, to name a few features.  Very good package to analyze the built environment.
 
-  - [pysal](https://pysal.org/) - 
+The next couple of packages are specific to geospatial analysis.  They are more complex, with a variety of use cases.  I'm including them in this basic interview to give a starting point for the next level of analysis.
+
+  - [pysal](https://pysal.org/) - The swiss army knife for spatial data science.  It was started at Arizona State University, and has a strong core of developers and past participants.  The packages are organized around three themes:
+
+      - Explore - Tools for exploratory spatial data analysis (ESDA).   Two important ones used for analyzing LA data are [momepy](http://docs.momepy.org/en/stable/) (urban morphology) and [spaghetti](https://pysal.org/spaghetti/) (network data analysis).
+      - Model - Statistical and spatial relationship model tools.  For starters, check out [tobler](https://github.com/pysal/tobler).  It provides tools and techniques to combine data from different polygon resolutions.  The techniques can be used to support small-scale analysis, i.e. combining census tract information with Neighborhood Councils for better, current demographics.
+      - Visualize
 
   - [geosnap](https://spatialucr.github.io/geosnap/) - Built with pysal and batteries included (census data)
 
