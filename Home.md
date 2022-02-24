@@ -52,19 +52,21 @@ Geospatial data formats include both vector and raster.  For this brief I focus 
 </body>
 </html>
 
-It is often said that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html).  Geodata enables the `where` in our models. It adds to non-spatial data science, providing notions of location, distance, and spatial interactions/relationships.  To use spatial data we need to deal with some representational issues. I'll address a few issues to wrap up this section.
+It is often said that [spatial is special](https://www.e-education.psu.edu/maps/l2_p2.html).  Geodata enables the `where` in our models. It adds to non-spatial data science, providing notions of location, distance, and spatial interactions/relationships.  To use spatial data we need to deal with some representational issues. I'll identify a few issues to wrap up this section.
 
-  1. Coordinate reference systems - 
+  1. Coordinate reference systems (CRS) - CRSs are an important topic with geodata.  An [overview](https://en.wikipedia.org/wiki/Spatial_reference_system) addresses the basic issues.  You don't need to understand all the nuances of this aspect of geodata for your analysis.  There are many [reference](https://spatialreference.org/) sites.  Here is one very [common CRS](http://epsg.io/4326).  It is important to know which reference system is used by your datasets and then standardize on one.  
 
-  2. Scale
+  2. Scale - Scale can be important for analysis to generate statistics for geospatial data.  For example, this [interesting overview](https://ctb.ku.edu/en/table-of-contents/assessment/assessing-community-needs-and-resources/small-area-analysis/main) identifies some of the issues when inferring statistics for a large area (i.e. Neighborhood Council) from small area features (i.e. census tracts).  Note: don't be confused when talking about [map scale](https://en.wikipedia.org/wiki/Scale_(map)#Large_scale,_medium_scale,_small_scale)!
 
-  3. Standards
+  3. Standards - Well-known text (wkt) is an important standard to represent geometries.  Initial development was by the [OGC](https://www.ogc.org/) but was moved to the [ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization).   
 
 # Geospatial Tools, Analysis, and Visualization
 
 This note assumes you know the basics of python and jupyter for [data analysis](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python).  It is focused on basic geodata tools.  There are many options not covered.  For example, it does not address GIS tools, like QGIS or ArcGIS.  I've also limited the explanation of map visualization tools.  There are [many options](https://holoviz.org/tutorial/Overview.html).
 
 ## Python libraries
+
+  - [geopandas](https://geopandas.org/en/stable/docs.html) - Dataframes are a common way to organize information for analysis.  Examples come from pandas, R, and excel.  Geopandas is a (pandas) dataframe with geometry.  It adds spatial tools to the basic tools of pandas.  It is the important data structure for python-based geodata.  
 
 ## Visualization
 
