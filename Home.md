@@ -66,7 +66,11 @@ This note assumes you know the basics of python and jupyter for [data analysis](
 
 ## Python libraries
 
-  - [geopandas](https://geopandas.org/en/stable/docs.html) - Dataframes are a common way to organize information for analysis.  Examples come from pandas, R, and excel.  Geopandas is a (pandas) dataframe with geometry.  It adds spatial tools to the basic tools of pandas.  It is the important data structure for python-based geodata.  
+  - [geopandas](https://geopandas.org/en/stable/docs.html) - Dataframes are a common way to organize information for analysis.  Examples come from pandas, R, and excel.  Geopandas is a (pandas) dataframe with geometry.  It adds spatial support to the basic tools of pandas.  It is the important data structure for python-based geodata.  A few examples include:
+
+  1 - It adds where to the dataframe row.  It can be absolute location, i.e. the lat/long, or, with some computation relative location.
+  2 - Geometries support spatial distance among rows.
+  3 - Geometry adds the ability to combine data.  You can compute intersections or apply features, with geometry, for spatial joins.
 
 ## Visualization
 
