@@ -96,12 +96,17 @@ The next couple of packages are specific to geospatial analysis.  They are more 
 
 ## Visualization
 
-As was noted in the [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) there are many different options.  
+As was noted in the [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) there are many different map-based options in the python ecosystem.  This section will look at three of them.  
+
+  - [folium](https://python-visualization.github.io/folium/) - leaflet.js based library
+
+  - [ipleaflet](https://github.com/jupyter-widgets/ipyleaflet) - [ipywidget-based](https://github.com/jupyter-widgets/ipywidgets)
+
+  - [holoviz](https://holoviz.org/) - This is a great example of combining the ipywidget-base packages.
+
+These three visualization packages show the options of ...
 
 ## Putting it all together
 
-### Next steps - GDS
 
-# Resources
-
-# References
+# Resources/References
