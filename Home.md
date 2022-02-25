@@ -98,7 +98,8 @@ The next couple of packages are specific to geospatial analysis.  They are more 
 
 The [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) noted there are many different visualization options in the python ecosystem.  This is also true for map-based visualizations.  This section will look at three approaches to map visualization.  
 
-  - [folium](https://python-visualization.github.io/folium/) - This leaflet.js based library is one of the standards.  You can find many tutorials, covering a variety of geospatial use cases.
+  - [folium](https://python-visualization.github.io/folium/) - This leaflet.js based library is one of the standards.  You can find many tutorials, covering a variety of geospatial use cases.  An [example use](https://github.com/hackforla/lasan) of folium maps for 311 data 
+ for access-the-data workshops.
 
   - [ipleaflet](https://github.com/jupyter-widgets/ipyleaflet) - [ipywidget-based](https://github.com/jupyter-widgets/ipywidgets)
 
