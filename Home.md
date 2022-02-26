@@ -103,6 +103,8 @@ The [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data
 
   - [ipyleaflet](https://github.com/jupyter-widgets/ipyleaflet) - [ipywidget-based](https://github.com/jupyter-widgets/ipywidgets) TBD
 
+  - [leafmap](https://github.com/giswqs/leafmap) - 
+
   - [holoviz](https://holoviz.org/) - This is a great example of combining the ipywidget-base packages.  TBD
 
 
