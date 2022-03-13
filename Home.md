@@ -101,9 +101,9 @@ The [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data
   - [folium](https://python-visualization.github.io/folium/) - This leaflet.js based library is one of the standards.  You can find many tutorials, covering a variety of geospatial use cases.  An [example use](https://github.com/hackforla/lasan) of folium maps, using 311 data 
  for access-the-data workshops shows the processing steps from observations to visualization.
 
-  - [ipyleaflet](https://github.com/jupyter-widgets/ipyleaflet) - [ipywidget-based](https://github.com/jupyter-widgets/ipywidgets) TBD
+  - [ipyleaflet](https://github.com/jupyter-widgets/ipyleaflet) - ipyleaflet is a wrapper for leaflet.js that uses [ipywidget](https://github.com/jupyter-widgets/ipywidgets) for bidirectional communication with other controls.  Maps can be dynamic.  In contrast, folium maps are static.  There are some limitations on the map plugins/controls that have been implemented, but if you want interactivity with other widgets this is a good option.
 
-  - [leafmap](https://github.com/giswqs/leafmap) - 
+  - [leafmap](https://github.com/giswqs/leafmap) - leafmap is an interesting map option.  It is advertized as mapping with minimal coding.  It started in the google earth world with [geemap](https://geemap.org/).  If you use Google Earth Engine it is a good option.  Even though they say minimal coding it also has some good examples (dare I say code) on widget-based development.  The code is worth reading if you want to extend/integrate widgets in your workflow.
 
   - [holoviz](https://holoviz.org/) - This is a great example of combining the ipywidget-base packages.  TBD
 
