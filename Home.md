@@ -110,8 +110,16 @@ The [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data
 
 ## Putting it all together
 
-TBD
+There is a [github repo](https://github.com/researchsherpa/gds-tutorial) covering many of the basics.
 
 # Resources/References
 
-TBD
+This document, and the repo, include many different references.  This section includes some `courses` I've seen along the way.  Bits and pieces from each will help you on your journey.
+
+[Geographic Data Science for Applied Economists](http://darribas.org/gds4ae/content/pages/home.html)
+
+[Introduction to Python GIS](https://automating-gis-processes.github.io/CSC/index.html)
+
+[Open Source geospatial Programming & Remote Sensing](https://pygis.io/docs/a_intro.html)
+
+[git repo for Geographic Data Science with Python](https://github.com/sjsrey/geographic-data-science)
